@@ -52,16 +52,35 @@ The Splunk detection monitors:
 - Authentication frequency
 - Time-based attack patterns
 
----
 
+### Detection Rule
+
+The complete Splunk SPL detection query with line-by-line explanation is available here:
+
+[SSH Brute Force Detection Rule](detections/ssh-bruteforce-detection.md)---
+
+## Detection Engineering
+
+### Detection Name
+
+SSH Brute Force Detection
+
+### Objective
+
+Identify repeated SSH authentication failures that indicate possible password guessing or brute force activity.
+
+### Detection Rule
+
+The complete Splunk SPL detection query with line-by-line explanation is available here:
+
+[SSH Brute Force Detection Rule](detections/ssh-bruteforce-detection.md)
 ## Dashboard
 
 The Splunk dashboard provides visibility into:
 
 - Failed authentication attempts
 - Top attacking IP addresses
-- Targeted user accounts
-- Attack timeline
+- Targeted user accounts- Attack timeline
 
 This helps SOC analysts quickly identify and investigate suspicious login activity.
 
