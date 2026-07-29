@@ -1,0 +1,30 @@
+Brute Force Detection Lab - Snapshot Details
+
+Snapshots Created Before Testing:
+
+1. Kali Linux
+Snapshot Name:
+Before-Bruteforce-Attack
+
+Purpose:
+Restore attacker machine to clean state after attack simulation.
+
+
+2. Ubuntu Linux
+Snapshot Name:
+Splunk-Working-State
+
+Purpose:
+Restore Splunk server with working log collection configuration.
+
+
+3. Windows
+Snapshot Name:
+Forwarder-Working-State
+
+Purpose:
+Restore Windows machine with Universal Forwarder and logging configuration.
+
+
+Reason:
+Snapshots allow safe rollback after security testing.

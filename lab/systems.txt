@@ -1,0 +1,22 @@
+Brute Force Detection Lab - System Inventory
+
+Attacker Machine:
+OS: Kali Linux
+IP Address: 192.168.58.10
+Role: Attack Simulation
+
+SIEM Server:
+OS: Ubuntu Linux
+IP Address: 192.168.58.30
+Role: Splunk Server and Log Analysis
+
+Target Machine:
+OS: Windows
+IP Address: 192.168.58.40
+Role: Authentication Attack Target
+
+Network:
+Subnet: 192.168.58.0/24
+
+Virtualization:
+Platform: Oracle VirtualBox
